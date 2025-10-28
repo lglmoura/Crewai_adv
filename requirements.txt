@@ -1,8 +1,6 @@
 crewai
 crewai_tools
-
 crewai[tools]
-
 pandas
 ipykernel
 python-dotenv
