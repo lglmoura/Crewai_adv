@@ -6,8 +6,9 @@ from typing import List
 # you can use the @before_kickoff and @after_kickoff decorators
 # https://docs.crewai.com/concepts/crews#example-crew-class-with-decorators
 
-#from dotenv import load_dotenv, find_dotenv
-#load_dotenv(find_dotenv())
+from dotenv import load_dotenv
+import os
+load_dotenv()
 
 @CrewBase
 class BasicOllama():
@@ -17,8 +18,8 @@ class BasicOllama():
     tasks: List[Task]
 
     ollama_llm = LLM(
-        model= 'ollama/llama3',
-        base_url= 'http://localhost:11434',
+        model= os.getenv('MODEL'), #ollama/llama3',
+        base_url= os.getenv('BASE_URL'), # #'http://localhost:11434',
     )
 
 
