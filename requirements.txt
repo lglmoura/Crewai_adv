@@ -1,0 +1,16 @@
+crewai
+crewai_tools
+
+crewai[tools]
+
+pandas
+ipykernel
+python-dotenv
+jupyter
+pdfkit
+markdown
+yfinance
+duckduckgo_search
+sentence-transformers
+ddgs
+qdrant-client
